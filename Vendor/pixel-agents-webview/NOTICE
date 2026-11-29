@@ -1,0 +1,8 @@
+Pixel Agents webview UI (built output, unmodified)
+Source: https://github.com/pixel-agents-hq/pixel-agents.git
+Commit: 4dd14d612fd37d89ffbbc977959f572395c4eec8
+License: MIT (see LICENSE), Copyright (c) 2026 Pablo De Lucca
+Art: the pixel art is based on JIK-A-4's Metro City pack
+     (https://jik-a-4.itch.io/metrocity-free-topdown-character-pack), as credited by Pixel Agents.
+Built with: npm ci --ignore-scripts (repo root and webview-ui), npm run build (webview-ui).
+default-character-profiles.json is DEFAULT_CHARACTER_PROFILES from core/src/defaultCharacterProfiles.ts, exported as JSON.
